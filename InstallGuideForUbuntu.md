@@ -11,7 +11,7 @@ Please review current [software requirements](https://github.com/calagator/calag
 For the purposes of this guide, we'll be working with:
 
 -   Git 1.6.0.4
--   Java 1.6.0*13 WIKI PARSE WARNING: unterminated '\_'!*
+-   Java 1.6.0_13
 -   Ruby Enterprise Edition 1.8.6 (Apache 2, Ruby 1.8.6, Passenger 2.2.2, Ruby Gems 1.3.2)
 -   SQLite3
 
