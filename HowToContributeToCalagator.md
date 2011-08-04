@@ -16,9 +16,9 @@ If you're in the Portland area, come to a code sprint, meet some of the contribu
 
 ## For programmers
 
-[Development software requirements][DevelopmentSoftware] (What you'll need to install, and known problems)
+[Development software requirements](https://github.com/calagator/calagator/wiki/DevelopmentSoftware) (What you'll need to install, and known problems)
 
-[How to submit a patch][HowToSubmitAPatch] (Includes information on getting the current source from the repository)
+[How to submit a patch](https://github.com/calagator/calagator/wiki/HowToSubmitAPatch) (Includes information on getting the current source from the repository)
 
 ## Current issues
 
@@ -42,4 +42,4 @@ You can also edit events to add more information (such as a venue address, or th
 
 ## Outside Portland
 
-For information on extending Calagator beyond the Portland area, see [Calagator Outside Portland][CalagatorOutsidePortland]
+For information on extending Calagator beyond the Portland area, see [Calagator Outside Portland](https://github.com/calagator/calagator/wiki/CalagatorOutsidePortland)

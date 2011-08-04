@@ -32,7 +32,7 @@ I also suggest using only one level of indenting, as the combination of IE and G
 -   [Calagator Home](http://calagator.org/)
 -   [Calagator Events display](http://calagator.org/events)
 -   [Calagator Email list](http://groups.google.com/group/pdx-tech-calendar) (Google Group)
--   Calagator [Geocoding instructions][GeocodingAndMapping] for development versions
+-   Calagator [Geocoding instructions](https://github.com/calagator/calagator/wiki/GeocodingAndMapping) for development versions
 -   [Calagator Import](http://calagator.org/sources)
 -   [Calagator Issues List](http://code.google.com/p/calagator/issues/list)
 -   [Calagator list of PDX Tech calendars to aggregate](http://spreadsheets.google.com/pub?key=pChl5a7IzmClfjuh4YxgOCQ) (Google spreadsheet)
