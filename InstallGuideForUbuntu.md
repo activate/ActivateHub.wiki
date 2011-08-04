@@ -6,7 +6,7 @@ How to install Calagator with Ruby Enterprise Edition on Ubuntu Jaunty.
 
 This is a step-by-step install guide for setting up Calagator on a new Ubuntu 9.04 (Jaunty) server. There are several options for installing Ruby and Rails, of course, but in this case we will use Phusion's Ruby Enterprise Edition (REE). REE is a straightforward way to get up and running quickly and is recommended for production servers. It creates a self-contained environment for Ruby, Rails and gems which co-exists happily with your system Ruby.
 
-Please review current [software requirements](https://github.com/calagator/calagator/wiki/DevelopmentSoftware) for Calagator before you begin.
+Please review current [[software requirements | DevelopmentSoftware]] for Calagator before you begin.
 
 For the purposes of this guide, we'll be working with:
 

@@ -62,6 +62,6 @@ How to feed your events to Calagator
 
 -   Software to Install. See DevelopmentSoftware
 -   Geocoding instructions. See GeocodingAndMapping
--   Coding format conventions. See [Index\#Coding](https://github.com/calagator/calagator/wiki/Index#Coding)
--   links to external documentation See [Index\#Documentation](https://github.com/calagator/calagator/wiki/Index#Documentation)
+-   Coding format conventions. See [[Index\#Coding | Index#Coding]]
+-   links to external documentation See [[Index\#Documentation | Index#Documentation]]
 

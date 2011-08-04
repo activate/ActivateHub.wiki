@@ -8,9 +8,9 @@ Anything in the Portland Metro Area that might be of interest to local technolog
 
 # Can I use Calagator for my own community in (insert geographic area here)?
 
-Yes! Calagator now has a custom theming system that will allow you to set up your own custom calendar site. There's a [README](http://github.com/calagator/calagator/tree/ab2c50a91e838522f18b8870c47f13d73ab9bd28/themes) to help you get started. You might also want to check out the [Ubuntu install guide](https://github.com/calagator/calagator/wiki/InstallGuideForUbuntu) for help in getting Calagator up and running in production.
+Yes! Calagator now has a custom theming system that will allow you to set up your own custom calendar site. There's a [README](http://github.com/calagator/calagator/tree/ab2c50a91e838522f18b8870c47f13d73ab9bd28/themes) to help you get started. You might also want to check out the [[Ubuntu install guide | InstallGuideForUbuntu]] for help in getting Calagator up and running in production.
 
-If you do this, please let us know where we can find your site to add it to [our list](https://github.com/calagator/calagator/wiki/CalagatorInTheWild).
+If you do this, please let us know where we can find your site to add it to [[our list | CalagatorInTheWild]].
 
 There's always more work to be done to expand Calagator, though. Here's some areas we're looking at, and things you can do to help.
 
