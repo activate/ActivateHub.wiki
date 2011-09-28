@@ -10,4 +10,5 @@ Links to sites using Calagator:
 -   [French Chicago](http://www.frenchchicago.com/)
 -   [Corvalligator](http://corvalligator.org)
 -   [BendCal](http://bendcal.org)
+-   [TechCLT](http://calendar.techclt.com/)
 
