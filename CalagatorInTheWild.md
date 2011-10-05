@@ -11,4 +11,5 @@ Links to sites using Calagator:
 -   [Corvalligator](http://corvalligator.org)
 -   [BendCal](http://bendcal.org)
 -   [TechCLT](http://calendar.techclt.com/)
+-   [Tol-Calagator (Toledo)](http://tol-calagator.org/)
 
