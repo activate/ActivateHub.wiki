@@ -5,3 +5,7 @@ We might eventually like to have geometry for neighborhoods, and assign venues t
 
 
 For an example of how this would work, see [Yelp](http://www.yelp.com/search?find_desc=yoga&find_loc=Portland%2C+OR&ns=1#find_loc=Southeast+Portland,+Portland,+OR).
+
+
+http://code.flickr.com/blog/2008/10/30/the-shape-of-alpha/
+http://developer.yahoo.com/geo/geoplanet/
