@@ -13,3 +13,7 @@ Log into the production server, and cd to the directory containing the app insta
      => nil
 
 Associated events will become unassociated, but won't be deleted.
+
+## Updating CSS
+
+We're using LESS in themes/activate/stylesheets.  After making changes to the LESS files, run `rake less` to recompile.
