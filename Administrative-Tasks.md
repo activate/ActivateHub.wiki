@@ -17,3 +17,6 @@ Associated events will become unassociated, but won't be deleted.
 ## Updating CSS
 
 We're using LESS in themes/activate/stylesheets.  After making changes to the LESS files, run `rake less` to recompile.
+
+## Database migration on Ankh:
+`rake db:migrate RAILS_ENV="production"`
