@@ -57,4 +57,4 @@ heroku run rake db:seed --app activate-dublin
 
 You should now be able to access your copy of the project at http://activate-dublin.herokuapp.com/.
 
-For access to a RailsAdmin interface [beta] of the site, visit http://activate-dublin.herokuapp.com/admin.
+For access to a RailsAdmin interface [beta] of the site, visit http://activate-dublin.herokuapp.com/admin/.
