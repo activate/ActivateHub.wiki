@@ -4,8 +4,8 @@ The below post is ugly. [This Google Drive Doc](https://docs.google.com/a/activa
 But for the GitHub die hard:
 
 
-_**Daily / Weekly Curator Duties  **_
-_**(or, you know, whenever you can!)**_
+****_**Daily / Weekly Curator Duties  **_****
+**_**(or, you know, whenever you can!)**_**
 
 1)  Invite Activate to FB events!
 
