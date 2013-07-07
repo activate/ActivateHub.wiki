@@ -1,4 +1,4 @@
-**Initial Set-Up for Importing FB, Meetup and Plancast**
+_**Initial Set-Up for Importing FB, Meetup and Plancast**_
 
 The below outline is ugly. To view it in a more presentable format, [Check out this document](https://docs.google.com/a/activatepdx.org/document/d/17htLSBsl0cof0mqO5GQEiFBZ9Z1OcEu8AsTWuMbSm6A/edit) in Google Drive. Much easier on the eyes.
 
@@ -6,7 +6,7 @@ The below outline is ugly. To view it in a more presentable format, [Check out t
 
 
 1)  Create a city-specific Activate Gmail account.
-a.      ie - ActivateDetroit@gmail.com  or ActivatePhillyCal@gmail
+a.      ie - ActivateDetroit@gmail  or  ActivatePhillyCal@gmail
 b.      All FB feeds, Event Brite and Plancast events will feed into the Google calendar at this e-mail address.    
 
 
