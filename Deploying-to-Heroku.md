@@ -59,6 +59,7 @@ You should now be able to access your copy of the project at http://activate-dub
 
 For access to a RailsAdmin interface [beta] of the site, visit http://activate-dublin.herokuapp.com/admin/.
 
+
 ### Geocoding / Maps API Support
 This project is currently configured to use the Google Maps API to display maps and convert addresses to lat/long coordinates.  To take advantage venue maps, you will need to enable V1 and V2 of the Google Maps API and create a Google API key.  Use the following instructions but also enable V2 when enabling V3 when you get to step 3: [[https://developers.google.com/maps/documentation/javascript/tutorial#api_key]]
 
@@ -67,3 +68,9 @@ To use the API key with your heroku account, set the GOOGLE_API_KEY heroku varia
 heroku config:set HEROKU_API_KEY=mygoogleapikey --app activate-dublin
 heroku restart --app activate-dublin
 ```
+
+
+### Background Jobs / Re-Importing Sources
+Heroku has a [scheduler add-on](https://addons.heroku.com/scheduler) that can be used to run maintenance tasks in the background; they charge about $0.10/hour for for time used.  If you add this add-on, you can enable pulling new calendar events and updates from existing calendar sources on a nightly basis.
+
+Schedule `rake sources:import:all[activate-dublin.herokuapp.com]` to run daily at 10:30 UTC (3:30AM PDT).
