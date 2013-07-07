@@ -33,7 +33,7 @@ heroku run rake db:migrate --app $HEROKU_APP
 heroku restart --app $HEROKU_APP
 ```
 
-## Configuring Your Site
+### Configuring Your Site
 All commands in this section are examples and you should change values to match your site.
 
 Run `heroku run rails console --app activate-dublin` to get to a rails console:
@@ -58,3 +58,12 @@ heroku run rake db:seed --app activate-dublin
 You should now be able to access your copy of the project at http://activate-dublin.herokuapp.com/.
 
 For access to a RailsAdmin interface [beta] of the site, visit http://activate-dublin.herokuapp.com/admin/.
+
+### Geocoding / Maps API Support
+This project is currently configured to use the Google Maps API to display maps and convert addresses to lat/long coordinates.  To take advantage venue maps, you will need to enable V1 and V2 of the Google Maps API and create a Google API key.  Use the following instructions but also enable V2 when enabling V3 when you get to step 3: [[https://developers.google.com/maps/documentation/javascript/tutorial#api_key]]
+
+To use the API key with your heroku account, set the GOOGLE_API_KEY heroku variable and restart:
+```
+heroku config:set HEROKU_API_KEY=mygoogleapikey --app activate-dublin
+heroku restart --app activate-dublin
+```
