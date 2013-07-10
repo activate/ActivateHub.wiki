@@ -21,7 +21,7 @@ heroku config:set \
   BUNDLE_GEMFILE=Gemfile.heroku \
   RACK_ENV=production \
   RAILS_ENV=production \
-  -app $HEROKU_APP
+  --app $HEROKU_APP
 
 heroku labs:enable user-env-compile --app $HEROKU_APP
 
