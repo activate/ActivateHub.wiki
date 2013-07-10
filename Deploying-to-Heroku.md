@@ -65,7 +65,7 @@ This project is currently configured to use the Google Maps API to display maps 
 
 To use the API key with your heroku account, set the GOOGLE_API_KEY heroku variable and restart:
 ```
-heroku config:set HEROKU_API_KEY=mygoogleapikey --app activate-dublin
+heroku config:set GOOGLE_API_KEY=mygoogleapikey --app activate-dublin
 heroku restart --app activate-dublin
 ```
 
