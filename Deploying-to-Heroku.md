@@ -15,6 +15,7 @@ export HEROKU_APP="activate-dublin"
 
 heroku create --app $HEROKU_APP --buildpack https://github.com/activate/heroku-buildpack-ruby.git
 heroku addons:add heroku-postgresql:dev --app $HEROKU_APP
+heroku addons:add pgbackups:auto-month --app $HEROKU_APP
 
 heroku config:set \
   BUNDLE_GEMFILE=Gemfile.heroku \
