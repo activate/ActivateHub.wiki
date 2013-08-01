@@ -10,9 +10,7 @@ You can change the width to something other than 100% if that doesn't work for y
 
 If you want a custom title instead of "You are here. Go somewhere", change the widget URL to look like:
 
-```
-http://portland.activatehub.org/events/widget?title=When you wish upon a star...
-```
+> http://portland.activatehub.org/events/widget?**title=When you wish upon a star...
 
 
 If you want to completely hide the title and the calendar/list switcher in the upper right corner, you can do something like:
@@ -40,4 +38,4 @@ You can visit any of the widget URLs directly in your browser to test that they'
 
 
 
-There is not currently any way to view the event description in the widget without having to click on an event and be taken to the activatehub site.  There is also not currently any way to automatically resize the calendar widget so you don't have to scroll inside the widget itself.  Both of these will be addressed at some point in the future, but not within the next week.
+There is not currently any way to view the event description in the widget without having to click on an event and be taken to the activatehub site.  There is also not currently any way to automatically resize the calendar widget so you don't have to scroll inside the widget itself.  Both of these will be addressed at some point in the future.
