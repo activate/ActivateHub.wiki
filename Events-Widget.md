@@ -10,12 +10,13 @@ You can change the width to something other than 100% if that doesn't work for y
 
 If you want a custom title instead of "You are here. Go somewhere", change the widget URL to look like:
 
-> http://portland.activatehub.org/events/widget?**title=When you wish upon a star...
-
+```
+http://portland.activatehub.org/events/widget?title=When you wish upon a star...
+```
 
 If you want to completely hide the title and the calendar/list switcher in the upper right corner, you can do something like:
 
-```
+```plain
 http://portland.activatehub.org/events/widget?title=&views=&view=list
 http://portland.activatehub.org/events/widget?title=&views=&view=calendar
 ```
@@ -26,7 +27,7 @@ http://portland.activatehub.org/events/widget?title=&views=&view=calendar
 
 If you want your widget to only show events belonging to the "environment", "climate change" or "sustainability" topics:
 
-```
+```plain
 http://portland.activatehub.org/events/widget?topic=environment,climate change,sustainability
 ```
 
