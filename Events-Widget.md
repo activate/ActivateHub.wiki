@@ -10,7 +10,7 @@ You can change the width to something other than 100% if that doesn't work for y
 
 If you want a custom title instead of "You are here. Go somewhere", change the widget URL to look like:
 
-```
+```plain
 http://portland.activatehub.org/events/widget?title=When you wish upon a star...
 ```
 
