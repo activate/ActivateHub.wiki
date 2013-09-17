@@ -43,6 +43,8 @@ Run `heroku run rails console --app activate-dublin` to get to a rails console:
 Site.create( 
   :name   => 'Staging Ground',
   :domain => 'activate-dublin.herokuapp.com',
+  :timezone => 'Pacific Time (US & Canada)',
+  :locale => 'en-x-activate-hub',
 )
 
 User.create(
@@ -51,14 +53,9 @@ User.create(
 )
 ```
 
-Once you have a site created, you can populate it with some types and topics topics:
-```
-heroku run rake db:seed --app activate-dublin
-```
-
 You should now be able to access your copy of the project at http://activate-dublin.herokuapp.com/.
 
-For access to a RailsAdmin interface [beta] of the site, visit http://activate-dublin.herokuapp.com/admin/.
+For access to a admin interface where you can create topics and types, visit http://activate-dublin.herokuapp.com/admin/.
 
 
 ### Geocoding / Maps API Support
