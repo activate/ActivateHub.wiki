@@ -33,7 +33,8 @@ http://portland.activatehub.org/events/widget?topic=environment,climate change,s
 
 Don't put any spaces after the commas or anything as the server thinks that is significant.
 
-
+You can also now filter the widget to only include events for specific organizations:
+http://portland.activatehub.org/events/widget?organization=1,8,14
 
 You can visit any of the widget URLs directly in your browser to test that they're showing the correct information.
 
