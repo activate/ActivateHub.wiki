@@ -39,4 +39,4 @@ You can visit any of the widget URLs directly in your browser to test that they'
 
 
 
-There is not currently any way to view the event description in the widget without having to click on an event and be taken to the activatehub site.  There is also not currently any way to automatically resize the calendar widget so you don't have to scroll inside the widget itself.  Both of these will be addressed at some point in the future.
+There is not currently any way to automatically resize the calendar widget so you don't have to scroll inside the widget itself.  
