@@ -46,11 +46,6 @@ Site.create(
   :timezone => 'Pacific Time (US & Canada)',
   :locale => 'en-x-activate-hub',
 )
-
-User.create(
-  :email => 'your@email.addr',
-  :password => 'your_password',
-)
 ```
 
 You should now be able to access your copy of the project at http://activate-dublin.herokuapp.com/.
@@ -71,4 +66,4 @@ heroku restart --app activate-dublin
 ### Background Jobs / Re-Importing Sources
 Heroku has a [scheduler add-on](https://addons.heroku.com/scheduler) that can be used to run maintenance tasks in the background; they charge about $0.10/hour for for time used.  If you add this add-on, you can enable pulling new calendar events and updates from existing calendar sources on a nightly basis.
 
-Schedule `rake sources:import:all[activate-dublin.herokuapp.com]` to run daily at 10:30 UTC (3:30AM PDT).
+Schedule `rake sources:import[activate-dublin.herokuapp.com,*]` to run daily at 10:30 UTC (3:30AM PDT).
